@@ -11,6 +11,7 @@ This provides the overall structure of the game.
 
 Written by David Johnson for CS 1400.
 """
+
 def main():
     """
     Call the three levels of the game and
@@ -19,7 +20,7 @@ def main():
     """
     # Edit this to call level1 when you make
     # your own level.
-    passed_level1 = example_level1.example_level1()
+    passed_level1 = level1.level1()
     # If False is returned from the level, it means a failed level
     if not passed_level1:
         display_win_or_loss.display_loss_screen()
