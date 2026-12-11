@@ -5,6 +5,7 @@ import example_level1
 import display_win_or_loss
 import pygame
 import sys
+import start_screen
 
 """
 This provides the overall structure of the game.
@@ -18,6 +19,7 @@ def main():
     display a loss or win screen.
     :return:
     """
+    start_screen.start_screen()
     # Edit this to call level1 when you make
     # your own level.
     passed_level1 = level1.level1()
